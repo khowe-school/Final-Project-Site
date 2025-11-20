@@ -1,0 +1,122 @@
+@charset "utf-8";
+ol{
+    text-align: left;
+}
+
+body {
+    margin-left: 50px;
+    margin-right: 50px;
+    background-color: #9678bb;
+    text-align: center;
+    font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", serif;
+    color: #FFFFFF;
+    font-size: 14px;
+	
+}
+
+
+h3 {
+    font-style: italic;
+    font: x-large;    
+}
+
+footer{
+    text-align: center;
+    text-decoration-color: white;
+}
+
+p{
+	text-align: center;
+}
+
+tbody{
+    text-align: center;
+    font-style: oblique;
+    padding-bottom: 20px;
+}
+
+
+.button {
+    align-items: center;
+    appearance: button;
+    background-color: #642f80;
+    border-radius: 9px;
+    border-style: thick;
+    border-color: #e5cef0;
+    color: #fff;
+    cursor: pointer;
+    display: wrap;
+    font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+    font-size: 100%;
+    text-decoration: none;
+    line-height: 1.15;
+    margin-top: 20px;
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-bottom: 100px;
+    padding: 20px 40px;
+    text-align: center;
+    text-transform: oblique;
+
+ 
+}
+button a {
+    text-decoration: none;
+}
+
+.button:active {
+  background-color: #341345;
+}
+
+.button:hover {
+    background-color: #965cb5;
+    font-size: 120%;
+}
+
+.overall_container{
+	align-content: center;
+	display: inline-flex;
+}
+
+.imgcontainer{
+	
+}
+
+body a {
+    text-decoration: underline;
+    color: white;
+	
+}
+header {
+    background-color: #311a53;
+    position: fixed;
+    align-content: center;
+    left: 0px;
+    top: 0px;
+    right: 0px;
+
+}
+footer a {
+    text-align: center;
+    position: relative;
+    align-content: center;
+    color: white;
+}
+footer {
+    background-color: #311a53;
+    background-size: cover;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: auto;
+    padding-top: 10px;
+}
+nav button {
+    padding-bottom: 20px;
+}
+
+@media screen{
+.buttons {
+}
+
+}
